@@ -1,4 +1,5 @@
 
+
 # 🧪 Docker Fundamentals Lab — Build, Push, Compose, Debug
 
 Welcome! This lab is designed as a **simple, practical workflow** you can run in class. You’ll containerize a tiny web app, build and tag an image, push it to **your** container registry, wire that image into a Compose file, bring it up, and then do bite‑sized debugging quickfires.
